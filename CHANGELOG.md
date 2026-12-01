@@ -4,6 +4,13 @@ All notable changes to JobStreaming are documented here. The project follows sem
 versioning where practical during its `0.x` alpha series. Adapter compatibility can
 still change when upstream boards drift.
 
+## [Unreleased]
+
+### Added
+
+- Jobicy remote job discovery through its public API, with location and keyword
+  filtering, resumable pagination, and attributed Jobicy listing links.
+
 ## [0.1.0] - 2026-11-27
 
 ### Changed

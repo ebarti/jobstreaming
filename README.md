@@ -515,11 +515,25 @@ except StreamCancelledError:
 | Bayt | page | Currently supports keyword search and international results. |
 | Naukri | page | Requires `JOBSTREAMING_NAUKRI_NKPARAM`. India-focused. A non-empty `search_term` is required. |
 | BDJobs | page | Bangladesh-focused. Detail pages are fetched concurrently within each result page. |
+| Jobicy | cursor | Public remote jobs API. No API key required. Listings cover the last seven days. |
 
 Adapters declare their supported filter names and, for enum filters such as
 `job_type`, supported values. If a selected adapter cannot honor a requested filter or
 value, the stream emits a `WarningEvent` and omits the parameter instead of silently
 implying that it was applied.
+
+### Jobicy
+
+Use `site_name="jobicy"` with `stream_search`, `stream_jobs`, or `scrape_jobs`.
+Pass `location="Spain"` for Jobicy's Spain filter, or combine eligibility regions
+with `location="Spain, Europe, EMEA, Anywhere"`. The search accepts Jobicy country
+and region names or slugs. Omit `location` to search across all locations. Jobicy
+returns remote jobs and applies `search_term` as its keyword filter.
+
+The [public API](https://jobicy.com/jobs-rss-feed) supplies Jobicy listing URLs.
+Keep those URLs and credit Jobicy when displaying its listings. Employer application
+URLs are available through Jobicy's paid API. Public API cursors are valid for up to
+24 hours.
 
 ## Validated request API
 
