@@ -4,7 +4,7 @@ All notable changes to JobStreaming are documented here. The project follows sem
 versioning where practical during its `0.x` alpha series. Adapter compatibility can
 still change when upstream boards drift.
 
-## [Unreleased]
+## [0.2.0] - 2026-12-01
 
 ### Added
 
